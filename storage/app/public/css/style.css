@@ -3160,14 +3160,33 @@ ol {
 
 /*-------------------------------- Respinsive Media Styles --------------------------------*/
 
-@media screen and (max-width: 1110px) {
+@media (min-width: 1200px) {
     .header-section .container {
         display: flex;
-        flex-direction: column;
         align-items: center;
+        gap: clamp(16px, 2vw, 32px);
     }
-    .logo {
-        margin-top: 20px;
+    .header-section .logo {
+        flex: 0 0 70px;
+        height: auto;
+    }
+    .header-section .nav-menu {
+        flex: 1;
+    }
+    .header-section .mainmenu {
+        display: block;
+    }
+    .nav-menu .mainmenu > ul {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+    }
+    .nav-menu .mainmenu > ul > li {
+        margin-right: 0;
+    }
+    .header-section #mobile-menu-wrap {
+        display: none;
     }
 }
 
@@ -3319,12 +3338,13 @@ ol {
 
 /* Large Mobile: 480px */
 
-@media only screen and (max-width: 1035px) {
+@media only screen and (width < 1200px) {
     .header-section .container {
         display: inline-block;
         margin-bottom: 15px;
     }
     .logo {
+        margin-top: 20px;
         margin-right: 20px;
         height: auto;
     }

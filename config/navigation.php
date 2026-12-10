@@ -68,6 +68,11 @@ return [
             'label_en' => 'SPONSOR',
             'active' => ['sponsor', 'sponsor.*'],
         ],
+        [
+            'route' => 'galleries',
+            'label_vi' => 'Thư viện ảnh',
+            'label_en' => 'Galleries',
+        ],
     ],
 
     /*
@@ -84,6 +89,7 @@ return [
         ['route' => 'registration', 'label' => 'Registration'],
         ['route' => 'travel-support', 'label' => 'Travel Support'],
         ['route' => 'sponsor', 'label' => 'Sponsor'],
+        ['route' => 'galleries', 'label' => 'Galleries'],
         ['route' => 'blog', 'label' => 'Blog'],
         ['route' => 'contact', 'label' => 'Contact'],
     ],

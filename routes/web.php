@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\AbstractSubmissionController;
 use App\Http\Controllers\ContactLeadController;
+use App\Http\Controllers\GalleryController;
 use App\Http\Controllers\MailPreviewController;
 use App\Http\Controllers\RegistrationController;
 use App\Http\Controllers\RegistrationFileController;
@@ -44,6 +45,7 @@ Route::view('/travel-support/transportation', 'pages.travel-support.transportati
 Route::view('/travel-support/accommodation', 'pages.travel-support.accommodation')->name('travel-support.accommodation');
 
 Route::view('/sponsor', 'pages.sponsor.index')->name('sponsor');
+Route::get('/galleries/{day?}', GalleryController::class)->whereIn('day', ['16', '17'])->name('galleries');
 
 Route::view('/blog', 'pages.blog.index')->name('blog');
 
