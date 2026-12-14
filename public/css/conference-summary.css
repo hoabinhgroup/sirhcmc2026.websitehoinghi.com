@@ -1,0 +1,42 @@
+html:has(#conference-summary[open]) { overflow: hidden; }
+#conference-summary {
+  position: fixed;
+  inset: 0;
+  width: min(820px, 94vw);
+  max-height: 90vh;
+  max-height: 90dvh;
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 20px 80px rgba(0, 0, 0, .25);
+}
+#conference-summary::backdrop { background: rgba(12, 23, 36, .72); }
+#conference-summary[open] { display: flex; flex-direction: column; }
+#conference-summary .summary-scroll {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  outline: none;
+}
+#conference-summary img { width: 100%; height: auto; display: block; }
+#conference-summary article { padding: clamp(20px, 4vw, 44px); }
+#conference-summary h2 { font-size: clamp(26px, 4vw, 38px); font-weight: 700; }
+#conference-summary h3 { font-size: 21px; font-weight: 700; margin: 24px 0 12px; }
+#conference-summary p { line-height: 1.65; margin: 0 0 1em; }
+#conference-summary p:last-child { margin-bottom: 0; }
+#conference-summary .summary-close {
+  align-self: flex-end;
+  flex: none;
+  margin: 4px 12px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #bbb;
+  border-radius: 50%;
+  background: white;
+  color: #182637;
+  font: 28px/1 sans-serif;
+  cursor: pointer;
+}

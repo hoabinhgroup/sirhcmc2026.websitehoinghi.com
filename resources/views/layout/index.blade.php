@@ -21,6 +21,7 @@
   <link rel="stylesheet" href="{{ Storage::url('css/magnific-popup.css')}}" type="text/css">
   <link rel="stylesheet" href="{{ Storage::url('css/slicknav.min.css')}}" type="text/css">
   <link rel="stylesheet" href="{{ Storage::url('css/style.css') }}?v={{ @filemtime(storage_path('app/public/css/style.css')) }}" type="text/css">
+  <link rel="stylesheet" href="{{ asset('css/conference-summary.css') }}?v={{ filemtime(public_path('css/conference-summary.css')) }}">
   @stack('styles')
   @stack('header')
   @vite('resources/js/app.js')
@@ -34,6 +35,7 @@
   @include('components.header')
   @yield('content')
   @include('components.footer')
+  @include('components.conference-summary')
 
   <script src="{{ Storage::url('js/jquery-3.3.1.min.js')}}"></script>
   <script src="{{ Storage::url('js/bootstrap.min.js')}}"></script>
